@@ -1,0 +1,14 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Node (if contributors add tests later)
+node_modules/
+
+# Local workbook exports (users shouldn't commit their inventories)
+*_Workbook.html
+inventory.csv
+*.local.*
